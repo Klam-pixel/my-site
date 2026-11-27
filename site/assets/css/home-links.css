@@ -1,0 +1,14 @@
+
+
+
+.content-block-button.is-style-outline>.content-block-button__link:not(.has-background):hover {
+	background-color: var(--site--preset--color--secondary);
+	color: var(--site--preset--color--base);
+	border-color: var(--site--preset--color--secondary);
+}
+
+
+a {
+	text-decoration-thickness: .0625em !important;
+	text-underline-offset: .15em;
+}
