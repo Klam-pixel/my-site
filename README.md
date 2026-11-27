@@ -1,15 +1,15 @@
-# Kyle Meister — Journalism Portfolio
+# Kyle Meister — Communications, Journalism & Agentic AI Portfolio
 
 **Live portfolio:** [bluestranger.com](https://bluestranger.com)
 
-This is the professional portfolio of Kyle Meister, a journalist and photojournalist interested in the people, experiences, and issues that shape a community. His work combines careful research, interviews, clear writing, and visual storytelling to give readers an informed view of the subjects he covers.
+This is the professional portfolio of Kyle Meister, a Communications student at the University of Maryland with experience in journalism and photojournalism and a growing interest in agentic AI. His work combines careful research, interviews, clear writing, and visual storytelling to give readers an informed view of the subjects he covers.
 
-The portfolio brings together published reporting for *The Advocate* at Montgomery College, photo stories and event coverage, and interview-based features for *Most Magazine*. It also includes background on Kyle’s approach to journalism and a growing collection of projects exploring practical uses for agentic AI.
+The portfolio brings together published reporting for *The Advocate* at Montgomery College, photo stories and event coverage, and interview-based features for *Most Magazine*. It also includes background on Kyle’s approach to communications and storytelling and a growing collection of projects exploring practical uses for agentic AI.
 
 ## Explore the portfolio
 
 - [Writing and reporting](https://bluestranger.com/writing/): campus and community reporting, student life, civic engagement, photojournalism, and magazine features.
-- [About Kyle](https://bluestranger.com/about/): journalism background, interests, and contact information.
+- [About Kyle](https://bluestranger.com/about/): communications studies, journalism background, interests, and contact information.
 - [Agentic AI projects](https://bluestranger.com/agentic-ai/): an evolving collection of experiments and lessons from building with AI agents.
 
 For professional inquiries, contact [kyle@bluestranger.com](mailto:kyle@bluestranger.com).
