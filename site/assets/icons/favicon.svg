@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Origami bird</title>
+  <path fill="#FF6D15" d="M0 30 22 34 7 1 41 24 52 13 64 21 53 25 26 63 19 46Z"/>
+  <path fill="#CD183B" d="M0 30 22 34 41 24 19 46Z"/>
+  <path fill="#FF9D19" d="M7 1 41 24 22 34Z"/>
+  <path fill="#F02C32" d="M19 46 53 25 26 63Z"/>
+  <path fill="#FFB524" d="M52 13 64 21 53 25Z"/>
+</svg>
