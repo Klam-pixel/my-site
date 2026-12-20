@@ -5,21 +5,25 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from build import build
 
 
-SITE_DIR = Path(__file__).resolve().parent / "site"
 
 
-def main():
+def main(directory):
+    site = Path(directory) / "public"
+    build(site)
     parser = argparse.ArgumentParser(description="Serve the site directory locally.")
     parser.add_argument("--host", default="127.0.0.1", help="interface to bind (default: 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8000, help="port to serve on (default: 8000)")
     args = parser.parse_args()
 
-    handler = partial(SimpleHTTPRequestHandler, directory=str(SITE_DIR))
+    handler = partial(SimpleHTTPRequestHandler, directory=str(site))
     server = ThreadingHTTPServer((args.host, args.port), handler)
 
-    print(f"Serving {SITE_DIR}")
+    print(f"Serving {site}")
     print(f"Open http://{args.host}:{args.port}/ (press Ctrl+C to stop)")
 
     try:
@@ -31,4 +35,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    with TemporaryDirectory() as directory:
+        main(directory)

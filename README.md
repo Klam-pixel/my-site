@@ -22,6 +22,6 @@ The website is a static site in the `site/` directory. With Python 3 installed, 
 python3 serve.py
 ```
 
-Then open [http://127.0.0.1:8000](http://127.0.0.1:8000). No package installation or build step is required.
+Then open [http://127.0.0.1:8000](http://127.0.0.1:8000). The server builds a temporary copy on startup. Restart it after editing a page.
 
-The GitHub Actions workflow deploys the contents of `site/` to GitHub Pages when changes are pushed to `main`.
+Edit the `index.tmpl` files in `site/` and link to directory URLs. On pushes to `main`, GitHub Actions runs `python3 build.py public` and deploys the generated pages, sitemap and assets.
